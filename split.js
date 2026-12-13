@@ -130,7 +130,7 @@ document.body.onkeyup = function (e) {
 
     let primaryActionKeybind = ["Space"]
     try {
-        const keybindings = Object.entries(localStorage).find(entry => entry[0].startsWith(`__GEOGUESSR_KEY_BINDINGS__${playerId}`))
+        const keybindings = Object.entries(localStorage).find(entry => entry[0].startsWith(`__GEOGUESSR_KEY_BINDINGS__`))
         primaryActionKeybind = JSON.parse(keybindings[1])["bindings"]["primaryAction"]
     } catch {
         console.warn("Could not find keybinds, will default to spacebar")
